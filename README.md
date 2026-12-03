@@ -4,7 +4,13 @@
 
 Open Samsung's **Watch only** confirmation from a tile, a watch face complication, or a double press of Home. WatchReserve puts manual battery settings within reach on your Galaxy Watch. You still choose whether to turn the mode on.
 
-**[Download the technical preview (v0.2.2)](https://github.com/brenopoubel0324/watchreserve-app/releases/download/v0.2.2/WatchReserve-0.2.2.apk)** · [SHA-256](https://github.com/brenopoubel0324/watchreserve-app/releases/download/v0.2.2/WatchReserve-0.2.2.apk.sha256) · [Release notes](https://github.com/brenopoubel0324/watchreserve-app/releases/tag/v0.2.2)
+## Downloads
+
+| Channel | Availability |
+| --- | --- |
+| **Public test build** | **Technical preview v0.2.2.** [Watch APK](https://github.com/brenopoubel0324/watchreserve-app/releases/download/v0.2.2/WatchReserve-0.2.2.apk) · [SHA-256](https://github.com/brenopoubel0324/watchreserve-app/releases/download/v0.2.2/WatchReserve-0.2.2.apk.sha256) · [Release notes](https://github.com/brenopoubel0324/watchreserve-app/releases/tag/v0.2.2) |
+| **Stable** | A stable public release is pending. |
+| **Legacy** | [Earlier previews](https://github.com/brenopoubel0324/watchreserve-app/releases), including Watch8-Battery v0.1.0, are available for reference. |
 
 ## Compatibility
 

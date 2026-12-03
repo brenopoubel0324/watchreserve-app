@@ -1,6 +1,15 @@
 # Install WatchReserve
 
-Download `WatchReserve-0.2.2.apk` and its `.apk.sha256` file from the [technical preview](https://github.com/brenopoubel0324/watchreserve-app/releases/tag/v0.2.2). Compare the APK's SHA-256 with the value in the checksum file. In PowerShell, use `Get-FileHash -Algorithm SHA256 .\WatchReserve-0.2.2.apk`. On Linux, use `sha256sum -c WatchReserve-0.2.2.apk.sha256`. On macOS, use `shasum -a 256 -c WatchReserve-0.2.2.apk.sha256`.
+For public testing, use [technical preview v0.2.2](https://github.com/brenopoubel0324/watchreserve-app/releases/tag/v0.2.2).
+A stable public release is pending. Install the preview on the watch. A
+phone can serve as an installer, and the preview runs on the watch on its own.
+
+Download [WatchReserve-0.2.2.apk](https://github.com/brenopoubel0324/watchreserve-app/releases/download/v0.2.2/WatchReserve-0.2.2.apk)
+and its [SHA-256 checksum](https://github.com/brenopoubel0324/watchreserve-app/releases/download/v0.2.2/WatchReserve-0.2.2.apk.sha256).
+Compare the APK's SHA-256 with the checksum. In PowerShell, use
+`Get-FileHash -Algorithm SHA256 .\WatchReserve-0.2.2.apk`. On Linux, use
+`sha256sum -c WatchReserve-0.2.2.apk.sha256`. On macOS, use
+`shasum -a 256 -c WatchReserve-0.2.2.apk.sha256`.
 
 ## From a computer
 
