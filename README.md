@@ -18,9 +18,15 @@ WatchReserve targets **Galaxy Watch4 and newer models with Wear OS and Android A
 
 [What was tested](COMPATIBILITY.md) · [Previous previews](https://github.com/brenopoubel0324/watchreserve-app/releases)
 
-<img src="images/watch-only-emulator.png" alt="WatchReserve panel with the Watch only shortcut in Brazilian Portuguese" width="192">
+### Two tasks on the watch
 
-*Wear OS 5 emulator screenshot from the v0.2.2 test build. The shortcut is shown before validation.*
+<img src="images/watch-only-emulator.png" alt="Watch only shortcut before validation" width="160"> <img src="images/manual-measurement-emulator.png" alt="Start and stop controls for a manual measurement" width="160">
+
+*Wear OS 5 emulator screenshots from v0.2.2. The first shows the shortcut before validation. The second shows the manual measurement controls.*
+
+**Open a shortcut** · On the tested Watch8, the shortcut reached Samsung’s confirmation screen. The user decides whether to activate the mode.
+
+**Compare battery use** · A shorter route through Settings tells us nothing about battery life. See [how I would compare two measurement intervals](https://github.com/brenopoubel0324/agent-engineering-playbook/blob/main/engineering-cases.md#android-battery-diagnostics). Battery savings remain unmeasured.
 
 ## Install and set up
 
@@ -29,15 +35,6 @@ WatchReserve targets **Galaxy Watch4 and newer models with Wear OS and Android A
 3. Use the tile's **Só relógio** button, add the WatchReserve complication to a compatible watch face, or assign **Só relógio** to the Home button's double press if your watch offers it. The entry may appear as **WatchReserve** in Samsung's picker.
 
 Recheck the shortcut after a firmware update. When the direct shortcut is unavailable, the app opens a broader settings screen so you can continue there. WatchReserve runs on your watch without a paired phone during everyday use. It has no continuous battery monitor and requires no privileged permissions or bridge app. Wireless debugging can be turned off after installation.
-
-<details>
-<summary>See manual battery measurement</summary>
-
-<img src="images/manual-measurement-emulator.png" alt="WatchReserve screen for starting and ending a manual battery measurement" width="192">
-
-*Wear OS 5 emulator screenshot from the v0.2.2 test build.*
-
-</details>
 
 ## Support
 
